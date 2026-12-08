@@ -1,0 +1,10 @@
+:root{color-scheme:dark}
+body{margin:0;background:#0B080C;color:#efe6f0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:680px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:2rem;font-weight:600;margin:0 0 4px;color:#fff}
+h2{font-size:1.15rem;margin:32px 0 8px;color:#f3a6cf}
+p,li{color:#d9cbdc}
+.sub{color:#a596ab;margin:0 0 28px}
+a{color:#f3a6cf}
+.marca{display:inline-block;width:12px;height:12px;border-radius:50%;background:#DB3B91;box-shadow:0 0 14px #DB3B91;margin-right:10px;vertical-align:middle}
+footer{margin-top:48px;color:#8a7c93;font-size:.9rem}
